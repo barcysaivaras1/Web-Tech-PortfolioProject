@@ -1,0 +1,49 @@
+/*Defines page sizing*/
+body{
+    color: white;
+}
+/*Defines styling for image area*/
+figure{
+    background-color: black;
+    border: solid 1px green;
+    text-align: center;
+    padding: 2rem;
+}
+/*Sets size for image*/
+img{
+    height: auto;
+    width: 15rem;
+}
+/*Creates a flex box*/
+#AboutMe{
+    margin: 2rem;
+    display: flex;
+    margin-left: 15%;
+    margin-right: 15%;
+    flex-direction: column;
+    gap: 2rem;
+    margin-bottom: 10rem;
+}
+/*Defines styling for the title*/
+#title{
+    text-align: center;
+    font-size: 3rem;
+}
+/*Creates a flex box*/
+#Profile{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 0.5rem;
+}
+/*Sets styling for the text written*/
+#Info{
+    flex-grow: 0;
+    text-align: center;
+    padding: 1rem;
+    font-size: 1.25rem;
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+    background-color: black;
+    border: solid 1px green;
+}

@@ -1,0 +1,9 @@
+/*Defines size of inputs*/
+#title,#blogContent{
+    width: 15rem;
+}
+/*Defines size and style for blog content input*/
+#blogContent{
+    height: 20rem;
+    border: solid 2px green;
+}

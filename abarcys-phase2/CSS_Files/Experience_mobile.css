@@ -1,0 +1,22 @@
+/*Sets format placement for page*/
+#PageContent{
+    grid-template-areas: 
+    'ExperienceContent'
+    'Education'
+    'Comp';
+}
+/*Sets area template*/
+.EducationContent{
+    grid-template-areas: 
+    "text1"
+    "img1"
+    "text2"
+    "img2"
+    "text3"
+    "img3";
+
+}
+/*Sets image format*/
+img{
+    height: 10rem;
+}

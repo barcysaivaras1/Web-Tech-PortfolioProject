@@ -1,0 +1,158 @@
+body{
+    background-color: blanchedalmond;
+    margin: auto;
+    padding: auto;
+    font-size: 0.8em;
+    min-width: 10em ;
+    font-family: 'Labrada', serif;
+}
+#AboutMe img{
+    align-self: center;
+    width:100%;
+    height:auto;
+}
+.container{
+    margin: 3em;
+    padding: 2em;
+    background-color: wheat;
+    display: grid;
+    grid-template-areas:
+    'header'
+    'AboutMe'
+    'Education'
+    'Links'
+    'Research'
+    'Skills'
+    'Hobbies'
+    'TopMovies'
+    'footer';
+    gap: 1em;
+    border: solid 1px black;
+}
+header,#AboutMe,#Education,#Links,#Research,#Skills,#Hobbies,#TopMovies,footer{
+    max-width: auto;
+}
+a{
+    text-decoration: none;
+    color: green;
+}
+hgroup{
+    font-weight: bolder;
+    font-size: 1.25em
+}
+header{
+    grid-area: header;
+    padding: 0.5rem;
+    background-color: lightgoldenrodyellow;
+    margin: 0.5em;
+    text-align: center;
+    font-family: 'Climate Crisis', cursive;
+}
+header a{
+    color: black;
+    font-weight: bolder;
+    font-size: 2.5em;
+    flex-grow: 3;
+}
+nav{
+    display: flex;
+    flex-direction: column;
+}
+li{
+    padding: 0.3em;
+}
+header ul{
+    display: flex;
+    flex-direction: column;
+}
+#One{
+    order: 1;
+}
+#Two{
+    order: 2;
+}
+#Three{
+    order: 3;
+}
+header li a{
+    font-size: 1.5em;
+}
+#Links{
+    border: solid 1px black;
+    grid-area: Links;
+    padding: 0.3rem;
+    background-color: azure;
+    margin: 0.5em;
+}
+#AboutMe{
+    background-color: blanchedalmond;
+    border: solid 1px black;
+    display: flex;
+    flex-shrink: 1;
+    grid-area: AboutMe;
+    flex-direction: column;
+    padding: 0.5rem;
+    margin: 0.5em;
+}
+#Education{
+    background-color: blanchedalmond;
+    border: solid 1px black;
+    grid-area: Education;
+    padding: 0.5rem;
+    margin: 0.5em;
+    font-family: 'Mynerve', cursive;
+}
+#info1,#info2{
+    display: flex;
+    gap: 1em;
+}
+#Research{
+    border: solid 1px black;
+    margin: 0.5em;
+    grid-area: Research;
+    background-color: orange;
+    padding: 0.5rem;
+}
+#Skills,#Hobbies,#TopMovies{
+    border: solid 1px black;
+    background-color: lightgoldenrodyellow;
+}
+#Skills hgroup, #Hobbies hgroup, #TopMovies hgroup{
+    padding: 0.5em;
+    background-color: sandybrown;
+    color: aliceblue;
+}
+#Skills ul, #Hobbies ul, #TopMovies ul{
+    padding: 0.5em;
+    background-color: lightgoldenrodyellow;
+}
+#Skills{
+    margin: 0.5em;
+    grid-area: Skills;
+    padding: 0.5rem;
+}
+#Skills ul li{
+    display: grid;
+    grid-template-areas:
+    'img li'
+    'img li'
+    'img li';
+    grid-row: auto;
+}
+#Hobbies{
+    grid-area: Hobbies;
+    padding: 0.5rem;
+    margin: 0.5em;
+}
+#TopMovies{
+    grid-area: TopMovies;
+    padding: 0.5rem;
+    margin: 0.5em;
+}
+footer{
+    grid-area: footer;
+    padding: 0.5rem;
+    margin: 0.5em;
+    background-color: orangered;
+
+}

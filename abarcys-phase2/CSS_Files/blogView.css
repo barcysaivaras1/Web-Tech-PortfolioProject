@@ -1,0 +1,123 @@
+body{
+    font-family: 'Source Code Pro', monospace;
+}
+
+
+#viewBlog{
+    margin-bottom: 10rem;
+    background-color: black;
+    border: solid 2px green;
+    margin: 5rem;
+    margin-bottom: 10rem;
+}
+#blogPost{
+    color: white;
+    display: flex;
+    flex-direction: column;
+    row-gap: 2rem;
+    margin: 2rem;
+    height: auto;
+    width: auto;
+}
+#blogTop{
+    display: grid;
+    grid-template-areas: 
+    '. date'
+    'title .';
+    row-gap:1rem;
+    grid-template-columns: 80%;
+
+}
+.blogDate{
+    grid-area: date;
+    font-size: 0.8rem;
+}
+.blogTitle{
+    grid-area: title;
+    display: block;
+    font-size: 1.5rem;
+    flex-shrink: 0;
+    overflow-wrap: break-word;
+}
+.blogContent{
+    word-wrap: break-word;
+}
+hr{
+    width: 100%;
+    border: 1px solid green;
+}
+#addpost,#Month,#submit,#submitComment{
+    display: block;
+    text-decoration: none;
+    text-align: center;
+    font-family: 'Source Code Pro', monospace;
+    font-weight: bolder;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 2rem;
+    width: 20rem;
+    height: auto;
+    font-size: 1.5rem;
+    background-color: black;
+    color: white;
+    border: solid 1px green;
+}
+#submit,#Month{
+    width: 10rem;
+    font-size: 1rem;
+}
+#viewBlog a{
+    text-decoration: none;
+}
+#addpost:hover ,#Month:hover,#submit:hover,#submitComment:hover,#Delete:hover,#DeletePost:hover{
+    background-color: green;
+}
+fieldset{
+    border: solid 0px black;
+}
+#blogComment{
+    width: 100%;
+}
+textarea{
+    background-color: green;
+}
+textarea::placeholder{
+    color: black;
+}
+#commentField{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+#commentSection{
+    display: flex;
+    flex-direction: column;
+    justify-content: left;
+}
+#commentHead{
+    text-decoration: underline;
+    font-size: 1rem;
+}
+#comment{
+    border-bottom: solid 1px green;
+    margin: 1rem;
+    font-size: 0.8rem;
+    word-wrap: break-word;
+}
+#Delete,#DeletePost{
+    font-family: 'Source Code Pro', monospace;
+    font-weight: bolder;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 2rem;
+    width: 10rem;
+    height: auto;
+    font-size: 0.8rem;
+    background-color: black;
+    color: white;
+    border: solid 1px green;
+}
+#DeletePost{
+    display: block;
+    margin-top: 1rem;
+}

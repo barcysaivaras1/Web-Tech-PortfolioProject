@@ -1,0 +1,75 @@
+/*Web Page Design*/
+
+/*This determines the format of the page*/
+#MainPage{
+    color: white;
+    display: grid;
+    grid-template-areas: 
+    'name'
+    'welcome'
+    'login';
+    text-align: center;
+    gap: 3rem;
+    margin-top: 10%;
+    margin-bottom: 10rem;
+}
+/*Removes styling for links*/
+#MainPage a{
+    color: white;
+    text-decoration: none;
+    font-size: 2rem;
+    margin: 1rem;
+    padding: auto;
+}
+/*Makes title bigger*/
+#MainPage hgroup{
+    font-size: 2rem;
+    font-weight: bolder;
+}
+
+/*Adds animation*/
+#login{
+    animation: logBlink 2s infinite;
+}
+/*Removes animation on hover*/
+#login:hover{
+    animation: none;
+}
+/*Adds animation on hover*/
+#logBox:hover{
+    background-color: black;
+    animation: rainbow 2s infinite;
+}
+/*Changes title size*/
+#MainPage hgroup h1{
+    font-size: 4rem;
+}
+/*Defines area*/
+#name{
+    grid-area: name;
+}
+/*Defines area*/
+#welcome{
+    grid-area: welcome;
+}
+/*Defines area*/
+#login{
+    grid-area: login;
+}
+/*Animations*/
+@keyframes logBlink{
+    0% { opacity: 1; }
+    25% { opacity: 1; }
+    50% { opacity: 0; }
+    75% { opacity: 1; }
+    100% { opacity: 1; }
+}
+
+@keyframes rainbow{
+    0%{ color: red;} 
+    20%{ color: orange;} 
+    40%{ color: yellow;} 
+    60%{ color: green;} 
+    80%{ color: blue;} 
+    100%{ color: violet;} 
+}

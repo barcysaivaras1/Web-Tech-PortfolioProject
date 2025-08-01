@@ -1,0 +1,92 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="reset.css">
+    <link rel="stylesheet" href="exercise4.css">
+    <title>Exercise 4 Forms</title>
+</head>
+<body>
+    <form method="POST" action="http://webprojects.eecs.qmul.ac.uk/un300/week4/week4_process.php">
+        <fieldset id="Section1">
+            <legend>Shirt Order Form</legend>
+            <p>
+                <label>Shirt Size :</label><br>
+                <select name="size" id="shirtSize">
+                    <option value="1">Choose a Shirt Size</option>
+                    <option value="2">XS</option>
+                    <option value="3">S</option>
+                    <option value="4">M</option>
+                    <option value="5">L</option>
+                    <option value="6">XL</option>
+                </select>
+            </p>
+            <p>
+                <label for="Sleeves">Sleeves</label><br>
+                <input type="radio" name="Sleeves" value="Short" checked>Short <br>
+                <input type="radio" name="Sleeves" value="Long" checked>Long <br>
+            </p>
+            <p>
+                <label for="Color">Choose Shirt Colour</label><br>
+                <input type="color" name="color" id="">
+            </p>
+            <p>
+                <label for="quantity">Quantity</label><br>
+                <input type="number" name="Quantity" id="">
+            </p>
+            <p>
+                <label for="date">Date Requested</label><br>
+                <input type="date" name="date" id="">
+            </p>
+
+    
+        </fieldset>
+        <fieldset id="Section2">
+            <p>
+                <label for="name">Name</label><br>
+                <input type="text" name="name" id="">
+            </p>
+            <p>
+                <label for="email">Email Address</label><br>
+                <input type="email" name="e-mail" id="">
+            </p>
+            <p>
+                <label for="telephone">Telephone Number</label><br>
+                <input type="text" pattern="[\+]\d{2}[\(]\d{2}[\)]\d{4}[\-]\d{4}" name="telephone" id="">Example : +44(44)5123-8412
+            </p>
+        </fieldset>
+        <fieldset id="Section3">
+            <p>
+                <label for="Address">Address</label><br>
+                <input type="text" name="Address" id="">
+            </p>
+            <p>
+                <label for="userCity">City</label><br>
+                <input type="text" name="city" list="cities">
+                <datalist id="cities">
+                    <option>Birmingham</option>
+                    <option>Glasgow</option>
+                    <option>London</option>
+                    <option>Manchester</option>
+                </datalist>
+            </p>
+            <p>
+                <label for="Post">Postcode</label><br>
+                <input type="text" name="Postcode" id="">
+            </p>
+        </fieldset>
+        <fieldset id="Section4">
+            <p>
+                <label for="ad">Please keep me informed about future shirt designs</label>
+                <input type="checkbox" name="accept" value="on">
+            </p>
+            <p>
+                <input type="submit" name="" id="submit">
+                <input type="reset" name="" id="reset">
+            </p>
+        </fieldset>
+    </form>
+    
+</body>
+</html>

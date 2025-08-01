@@ -1,0 +1,173 @@
+/*This is the body which sets up spacing font styles and background colour*/
+body{
+    background-color: blanchedalmond;
+    margin: auto;
+    padding: auto;
+    font-size: 1.2em;
+    min-width: 70em ;
+    font-family: 'Labrada', serif;
+}
+/*This just sets up the styling for the image in the about me section */
+#AboutMe img{
+    width:100%;
+    height:auto;
+}
+/*This sets up the container which will be the grid format for the website */
+.container{
+    margin: 3em;
+    padding: 2em;
+    background-color: wheat;
+    display: grid;
+    grid-template-areas:
+    'header header header header header'
+    'Research AboutMe AboutMe AboutMe Hobbies'
+    'Links AboutMe AboutMe AboutMe TopMovies'
+    'Skills Education Education Education Education'
+    'footer . . . .';
+    gap: 1em;
+    border: solid 1px black;
+}
+/*Changes styling for links */
+a{
+    text-decoration: none;
+    color: green;
+}
+/*Changes styling for head titles */
+hgroup{
+    font-weight: bolder;
+    font-size: 1.25em
+}
+/*Creates spacing for header */
+header{
+    grid-area: header;
+    padding: 0.5rem;
+    background-color: lightgoldenrodyellow;
+    margin: 0.5em;
+    font-family: 'Climate Crisis', cursive;
+}
+/*Changes styling for links in the header */
+header a{
+    color: black;
+    font-weight: bolder;
+    font-size: 2.5em;
+    flex-grow: 3;
+}
+/*Creates a flex box in for the links */
+nav{
+    display: flex;
+    flex-direction: row;
+}
+/*Creates padding for lists */
+li{
+    padding: 0.3em;
+}
+/*This creates a flex box for the lists in the header */
+header ul{
+    display: flex;
+    flex-direction: row;
+}
+/*This Dictates the order of the Links in the header */
+#One{
+    order: 1;
+}
+#Two{
+    order: 2;
+}
+#Three{
+    order: 3;
+}
+
+/*States font size for links in the header */
+header li a{
+    font-size: 1.5em;
+}
+
+/*Dictates styling for the Links section */
+#Links{
+    border: solid 1px black;
+    grid-area: Links;
+    padding: 0.3rem;
+    background-color: azure;
+    margin: 0.5em;
+}
+/*Dictates styling for the about me section */
+#AboutMe{
+    background-color: blanchedalmond;
+    border: solid 1px black;
+    display: flex;
+    flex-shrink: 1;
+    grid-area: AboutMe;
+    padding: 0.5rem;
+    margin: 0.5em;
+}
+/*Dictates styling for the education section */
+#Education{
+    background-color: blanchedalmond;
+    border: solid 1px black;
+    grid-area: Education;
+    padding: 0.5rem;
+    margin: 0.5em;
+    font-family: 'Mynerve', cursive;
+}
+/*Creates 2 flex boxes for the details in the education section */
+#info1,#info2{
+    display: flex;
+    gap: 1em;
+}
+/*This dicates the styling for the research section */
+#Research{
+    border: solid 1px black;
+    margin: 0.5em;
+    grid-area: Research;
+    background-color: orange;
+    padding: 0.5rem;
+}
+#Skills,#Hobbies,#TopMovies{
+    border: solid 1px black;
+    background-color: lightgoldenrodyellow;
+}
+/*Changes color for titles of 3 different sections */
+#Skills hgroup, #Hobbies hgroup, #TopMovies hgroup{
+    padding: 0.5em;
+    background-color: sandybrown;
+    color: aliceblue;
+}
+/*Changes style for the main content of the three different sections */
+#Skills ul, #Hobbies ul, #TopMovies ul{
+    padding: 0.5em;
+    background-color: lightgoldenrodyellow;
+}
+/*Sets up spacing */
+#Skills{
+    margin: 0.5em;
+    grid-area: Skills;
+    padding: 0.5rem;
+}
+/*Creates a grid and organises the images with the list text */
+#Skills ul li{
+    display: grid;
+    grid-template-areas:
+    'img li'
+    'img li'
+    'img li';
+}
+/*Sets up spacing */
+#Hobbies{
+    grid-area: Hobbies;
+    padding: 0.5rem;
+    margin: 0.5em;
+}
+/*Sets up spacing */
+#TopMovies{
+    grid-area: TopMovies;
+    padding: 0.5rem;
+    margin: 0.5em;
+}
+/*Sets up spacing */
+footer{
+    grid-area: footer;
+    padding: 0.5rem;
+    margin: 0.5em;
+    background-color: orangered;
+
+}

@@ -1,0 +1,55 @@
+/*Defines spacing for page*/
+body{
+    color: white;
+}
+/*Creates a flex box and defines spacing for main section*/
+#MainBlock{
+    margin: 3rem;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 3rem;
+    margin-bottom: 7rem;
+}
+/*Font size for title*/
+#MainBlock hgroup{
+    font-size: 2rem;
+}
+/*Defines style and spacing for title and input areas*/
+#PostBlog , #MainBlock hgroup{
+    border: solid 2px green;
+    background-color: black;
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+    padding-left: 5rem;
+    padding-right: 5rem;
+}
+/*Defines size of inputs*/
+input,textarea{
+    height: 2rem;
+    width: 35rem;
+}
+/*Defines style and spacing for title input*/
+#title{
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+    border: solid 2px green;
+}
+/*Defines size and style for blog content input*/
+#blogContent{
+    height: 10rem;
+    border: solid 2px green;
+}
+/*Defines spacing and styling for buttons*/
+#post , #reset{
+    margin-top: 2rem;
+    margin: 2rem;
+    width: 5rem;
+    height: 3rem;
+    background-color: green;
+    font-weight: bolder;
+    font-size: 1rem;
+    border-radius: 25%;
+    font-family: 'Source Code Pro', monospace;
+}

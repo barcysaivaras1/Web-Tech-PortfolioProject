@@ -1,0 +1,69 @@
+/*Universal Website Design*/
+/*Thisets the style for the background and the font for the whole website*/
+body{
+    font-family: 'Source Code Pro', monospace;
+    background-image:url(../Images/background.gif);
+    background-size: 25%;
+    background-repeat: repeat;
+}
+/*Sets the format for the header banner*/
+#PageBanner{
+    margin: auto;
+    border: solid black 1px;
+    padding: 1rem;
+    background-color: black;
+    color: white;
+    display: flex;
+    flex-flow: row;
+    font-size: 2rem;
+
+}
+/*Makes the name part of the banner take up more space*/
+#PageBanner hgroup{
+    flex-grow: 3;
+}
+/*Creates a flex box*/
+#PageBanner ul{
+    display: flex;
+    flex-flow: row;
+    gap: 2rem;
+}
+/*Sets styling for links*/
+#PageBanner a{
+    color: white;
+    text-decoration: none;
+}
+/*Sets style for hovering over links*/
+#PageBanner a:hover{
+    background-color: green;
+    border-radius: 50%;
+    padding-left: 1rem;
+    padding-right: 1rem;
+}
+/*Sets style and format for the footer on every page*/
+footer{
+    color: white;
+    font-size: 1.2rem;
+    position: fixed;
+    bottom: 0;
+    display: flex;
+    flex-direction: row-reverse;
+    width: 100%;
+    background-color: black;
+    border-top:solid 2px green ;
+    padding: 0.5rem;
+}
+/*Makes details on the footer take up more space*/
+#details{
+    flex-grow: 2;
+}
+/*Sets padding for footer content*/
+#copyright , footer ul{
+    padding-right: 2rem;
+    padding-left: 2rem;
+}
+/*Sets placement for content in the footer*/
+#copyright{
+    position: fixed;
+    bottom: 0%;
+}

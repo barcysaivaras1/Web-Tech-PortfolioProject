@@ -1,0 +1,17 @@
+/*Creates a flex box*/
+#Profile{
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+}
+/*Defines styling for the title*/
+#title{
+    font-size: 1.5rem;
+}
+/*Sets size for image*/
+img{
+    width: 10rem;
+}
+#Info{
+    font-size: 1rem;
+}

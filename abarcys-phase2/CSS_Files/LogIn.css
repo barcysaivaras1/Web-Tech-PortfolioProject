@@ -1,0 +1,50 @@
+/*Sets spacing for page*/
+body{
+    color: white;
+}
+/*Sets format and spacing for page*/
+#MainBlock{
+    margin: 6rem;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 3rem;
+    margin-bottom: 10rem;
+}
+/*sets title size*/
+#MainBlock hgroup{
+    font-size: 2rem;
+}
+/*Sets spacing and style for background of content*/
+#loginDetails , #MainBlock hgroup{
+    border: solid 2px green;
+    background-color: black;
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+    padding-left: 2rem;
+    padding-right: 2rem;
+}
+/*Changes label font*/
+label{
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+/*Chagnes size of input fields*/
+input{
+    height: 2rem;
+    border: solid 2px green;
+    width: auto;
+}
+/*Defines styling and spacing for buttons*/
+#submit , #reset{
+    margin-top: 1rem;
+    margin: 0.5rem;
+    width: 5rem;
+    height: 3rem;
+    background-color: green;
+    font-weight: bolder;
+    font-size: 1rem;
+    border-radius: 25%;
+    font-family: 'Source Code Pro', monospace;
+}

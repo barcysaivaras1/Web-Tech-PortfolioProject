@@ -1,0 +1,48 @@
+/* This sets up the spacing for the website*/
+body{
+    padding: 2rem;
+    min-width: 10rem;
+    margin: auto;
+}
+/*This creates the style for the entire form */
+form{
+    background-color: pink;
+    border: solid 1px purple;
+    padding: 1rem;
+    min-width: 25rem;
+    margin: auto;
+    margin-left: 35%;
+    margin-right: 35%;
+}
+/*This creates the borders and spacing for all of the input sections */
+#Section1,#Section2,#Section3{
+    margin-bottom: 1rem;
+    border:solid 1px violet;
+}
+/*This defines the style and spacing of the title for the form */
+legend{
+    padding-left: 35%;
+    padding-right: 35%;
+    text-align: center;
+    border: solid 1px black;
+    color: white;
+    background-color: blueviolet;
+    font-size: 1.5rem;
+    font-weight: bolder;
+}
+/*This defines the spacing and colour for the section with buttons */
+#Section4{
+    padding: 1rem;
+    border: solid 0px;
+    background-color: azure;
+}
+/*This defines the style and spacing of the buttons */
+#submit,#reset{
+    background-color: blue;
+    color: white;
+    padding: 1rem;
+    border-radius: 10%;
+    margin-top: 2rem;
+    margin-left: 15%;
+    margin-right: 10%;
+}

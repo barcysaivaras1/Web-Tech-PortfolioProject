@@ -1,0 +1,13 @@
+html, body, div, span, figure, h1, h2, h3, h4, h5, h6, p, em, strong, i, b{
+    margin: 0;
+    padding: 0;
+    border: 0;
+    font-size: 100%;
+    vertical-align: baseline;
+}
+
+ul, ol {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}

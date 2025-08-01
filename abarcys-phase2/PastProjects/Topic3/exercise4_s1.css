@@ -1,0 +1,107 @@
+ /* This Creates the base background for the page and places all elements in the center*/ 
+body{
+    background-color: khaki;
+    padding: 2em;
+    margin-left: auto;
+    margin-right: auto;
+    width: 40%;
+    min-width: 60%;
+}
+ /*Sets up the box for the title */ 
+.topheads{
+    margin: auto;
+    text-align: left;
+    font-family: sans-serif;
+    font-weight: bolder;
+    color: white;
+    background-color: rosybrown;
+}
+ /* Text format for the title*/ 
+.topheads h1{
+    font-size:3em;
+    font-family: sans-serif;
+    font-weight: bolder;
+}
+ /*Text format for the second title */ 
+.topheads h2{
+    font-size: 2em;
+    font-style: italic;
+}
+ /* Box for the jumplinks under the title*/ 
+.jumplinks{
+    background-color: burlywood;
+    border-top: solid 2px black;
+}
+ /*This is the text format for the links under the title */ 
+.jumplinks a{
+    font-size: 1.5em;
+    padding: 0.5em;
+    color: yellow;
+}
+ /* This creates a border around the whole title box and adds a space below it*/ 
+.titleSection{
+    border: solid 2px black;
+    margin-bottom: 2em;
+}
+ /*This creates the format for the headings of the about me section*/ 
+h3{
+    font-size: 1.25em;
+    border-bottom: solid 2px black;
+}
+ /* This sets the format for all elements within the about me section*/ 
+.detailsAboutMe{
+    padding: 1.5em;
+    border: solid 2px black;
+    background-color: wheat;
+    font-size: 1.5em;
+    font-family: 'Alegreya SC', serif;
+}
+ /*This sets the font style for all text elements other than headings and captions inside the about me section */ 
+.detailsAboutMe p, .detailsAboutMe li, .detailsAboutMe .cvLink{
+    font-size: 0.65em;
+    margin: auto;
+    padding: 0.15em;
+    background-color: blanchedalmond;
+}
+ /*This sets the format for all links */ 
+a{
+    color: rgba(233, 144, 11, 0.87);
+    font-weight: bolder;
+    font-family: 'Alegreya SC', serif;
+}
+ /*This gives padding for the image */ 
+figure{
+    padding: 1em;
+}
+ /*Defines style for the image and allows it to be resized */ 
+img{
+    max-width: 50%;
+    margin: auto;
+    width: auto;
+    height: auto;
+    border: solid 2px gold;
+}
+ /*Defines the style for the caption under the image */ 
+figcaption{
+    font-size: 0.6em;
+    font-style: italic;
+    color: gray;
+}
+ /*Creates a space between the footer and the about me section */ 
+.footerArea{
+    margin-top: 2em;
+}
+ /*Sets the style of the box of the footer */ 
+footer{
+    border: solid 1px black;
+    background-color: gainsboro;
+}
+ /*Makes text within the footer italic */ 
+footer p{
+    font-style: italic;
+}
+ /*Sets space for the links within the footer */ 
+footer nav{
+    margin: auto;
+    padding: 0.5em;
+}

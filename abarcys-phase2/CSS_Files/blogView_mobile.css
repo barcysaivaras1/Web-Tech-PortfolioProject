@@ -1,0 +1,26 @@
+#blogTop{
+    grid-template-areas: 
+    'date'
+    'title';
+}
+.blogTitle{
+    font-size: 1rem;
+}
+.blogContent{
+    font-size: 0.7rem;
+}
+#addpost,#Month,#submit,#submitComment{
+    width: 10rem;
+}
+#submitComment{
+    font-size: 1rem;
+}
+#blogComment{
+    height: 11rem;
+}
+hr{
+    margin-top: 1rem;
+}
+#DeletePost{
+    margin-top: 5rem;
+}

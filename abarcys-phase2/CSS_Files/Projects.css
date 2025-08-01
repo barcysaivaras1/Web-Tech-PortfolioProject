@@ -1,0 +1,31 @@
+/*Defines spacing for page*/
+body{
+    color: white;
+}
+/*Changes style for links*/
+#Projects a{
+    color: green;
+}
+/*Defines format and styling for the main section of the page*/
+#Projects{
+    margin: 3rem;
+    margin-top: 5rem;
+    margin-bottom: 7rem;
+    height: auto;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+    border: solid 2px green;
+    background-color: black;
+    padding: 2rem;
+}
+#Projects li{
+    padding: 1rem;
+}
+/*Changes title styling*/
+#Projects hgroup{
+    font-size: 1.5rem;
+    text-decoration: underline;
+}
+

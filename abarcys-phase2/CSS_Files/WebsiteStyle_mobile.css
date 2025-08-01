@@ -1,0 +1,23 @@
+/*Universal Website Design*/
+/*Thisets the style for the background and the font for the whole website*/
+body{
+    background-size: 50%;
+}
+/*Sets the format for the header banner*/
+#PageBanner{
+    align-items: center;
+    flex-flow: column;
+    font-size: 1rem;
+}
+/*Creates a flex box*/
+#PageBanner ul{
+    align-items: center;
+    flex-flow: column;
+    gap: 0.5rem;
+}
+/*Sets style and format for the footer on every page*/
+footer{
+    font-size: 0.8rem;
+    flex-direction: column-reverse;
+    height: 4rem;
+}
